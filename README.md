@@ -25,6 +25,10 @@ The article includes one contextual link using the anchor text **ldr full form**
 
 https://vayuyaan.com/blog/what-is-ldr-sensor/
 
+## Further reading
+
+For a practical explanation of LDR operation, light detection, and common applications, read the [LDR sensor guide on WordPress.com](https://vayuyaan.wordpress.com/2025/06/11/ldr-sensor-guide-for-beginners/).
+
 ## Technical checks before publishing
 
 - Confirm GitHub Pages is enabled and the generated URL matches the structured-data URL in the article.
