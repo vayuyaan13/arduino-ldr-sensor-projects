@@ -7,6 +7,14 @@
   <meta name="description" content="Compare LDRs and photodiodes by working principle, response speed, circuit needs, and use cases for Arduino and electronics projects.">
   <meta name="keywords" content="LDR vs photodiode, light sensor comparison, photoresistor vs photodiode, ambient light sensor, Arduino light sensor">
   <meta name="robots" content="index,follow">
+  <meta name="excerpt" content="Compare LDRs and photodiodes by working principle, response speed, circuit requirements and practical Arduino applications.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/vayuyaan13/arduino-ldr-sensor-projects/main/images/ldr-vs-photodiode-featured.svg">
+  <meta property="og:image:alt" content="LDR photoresistor and photodiode light sensor comparison">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/vayuyaan13/arduino-ldr-sensor-projects/main/images/ldr-vs-photodiode-featured.svg">
+  <meta name="twitter:title" content="LDR vs Photodiode: Which Light Sensor Should You Choose?">
+  <meta name="twitter:description" content="Compare light sensor behaviour, response speed, circuit needs and Arduino use cases.">
+
   <meta property="og:type" content="article">
   <meta property="og:title" content="LDR vs Photodiode: Which Light Sensor Should You Choose?">
   <meta property="og:description" content="Understand the practical differences between LDRs and photodiodes, including response speed, circuits, and Arduino use cases.">
@@ -19,7 +27,7 @@
     h1,h2,h3{line-height:1.25;letter-spacing:-.02em}h1{font-size:clamp(2.1rem,5vw,3.3rem);margin:.3em 0 .5em}h2{font-size:1.75rem;margin:2em 0 .65em}h3{font-size:1.2rem;margin:1.5em 0 .45em}
     p{margin:.8em 0}a{color:var(--accent);text-underline-offset:3px}ul{padding-left:1.4em}li{margin:.35em 0}.lede{font-size:1.12rem;color:#39465a}.meta{font-size:.9rem;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:28px}
     .table-wrap{overflow-x:auto;margin:1.2em 0}table{width:100%;border-collapse:collapse;font-size:.93rem;line-height:1.5}th,td{border:1px solid var(--line);padding:12px;text-align:left;vertical-align:top}th{background:#eef4f7}
-    .note{background:#f0f7fa;border-left:4px solid var(--accent);padding:14px 18px;margin:1.2em 0}footer{font-size:.9rem;color:var(--muted);margin:28px 0 0}
+    figure{margin:1.4em 0 1.8em}figure img{display:block;width:100%;height:auto;max-width:100%;border-radius:12px;border:1px solid var(--line)}figcaption{font-size:.88rem;color:var(--muted);margin-top:.45em}\n    .note{background:#f0f7fa;border-left:4px solid var(--accent);padding:14px 18px;margin:1.2em 0}footer{font-size:.9rem;color:var(--muted);margin:28px 0 0}
     @media(max-width:600px){body{font-size:16px}.wrap{padding:14px 10px 34px}article{border-radius:12px;padding:22px 17px}h2{font-size:1.45rem}th,td{padding:9px}}
   </style>
   <script type="application/ld+json">
@@ -29,6 +37,7 @@
     "headline": "LDR vs Photodiode: Which Light Sensor Should You Choose?",
     "description": "Compare LDRs and photodiodes by working principle, response speed, circuit needs, and use cases for Arduino and electronics projects.",
     "inLanguage": "en",
+    "image": "https://raw.githubusercontent.com/vayuyaan13/arduino-ldr-sensor-projects/main/images/ldr-vs-photodiode-featured.svg",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://vayuyaan13.github.io/arduino-ldr-sensor-projects/ldr-vs-photodiode.html"
@@ -44,6 +53,7 @@
       <header>
         <p class="meta">Electronics Guide · Light Sensors</p>
         <h1>LDR vs Photodiode: Which Light Sensor Should You Choose?</h1>
+        <figure><img src="images/ldr-vs-photodiode-featured.svg" width="1200" height="630" loading="eager" fetchpriority="high" decoding="async" alt="LDR photoresistor and photodiode compared as two types of light sensor"><figcaption>Both sensors detect light, but their electrical outputs and response characteristics differ.</figcaption></figure>
         <p class="lede">LDRs and photodiodes both detect light, but their electrical behaviour, response speed, and circuit requirements make them suitable for different projects.</p>
       </header>
 
@@ -52,11 +62,13 @@
       <p>An LDR changes its resistance, while a photodiode produces a light-dependent electrical current. That difference affects the circuit you need, response speed, and the kinds of projects each component suits. If you are new to LDRs, this guide to the <a href="https://vayuyaan.com/blog/what-is-ldr-sensor/">ldr full form</a> explains the term and the component's basic role in electronics.</p>
 
       <h2>How an LDR works</h2>
+      <figure><img src="images/ldr-voltage-divider.svg" width="1200" height="630" loading="lazy" decoding="async" alt="LDR and fixed resistor voltage divider connected to Arduino analog input A0"><figcaption>A voltage divider converts the LDR resistance change into a voltage an Arduino can read.</figcaption></figure>
       <p>An LDR, also called a photoresistor, changes resistance according to the light falling on its photosensitive surface. In common cadmium-sulfide types, resistance generally falls as light increases and rises in darkness.</p>
       <p>The LDR does not provide a ready-made digital signal by itself. To read it with a microcontroller, you usually combine it with a fixed resistor to form a voltage divider. The changing voltage at the junction can then be measured by an analog input.</p>
       <p>This makes an LDR straightforward for beginner projects such as an automatic night lamp or a simple light-level indicator. However, its response is relatively slow compared with a photodiode, and the relationship between resistance and illumination varies by component.</p>
 
       <h2>How a photodiode works</h2>
+      <figure><img src="images/photodiode-circuit.svg" width="1200" height="630" loading="lazy" decoding="async" alt="Photodiode light sensing circuit with current-to-voltage signal conditioning"><figcaption>A photodiode produces a light-dependent current that the circuit must convert into a useful signal.</figcaption></figure>
       <p>A photodiode is a semiconductor device that converts incident light into electrical current. A circuit measures that current, often using a resistor or a more specialised amplifier circuit.</p>
       <p>Photodiodes can respond quickly to changes in light. They are useful in applications that need fast detection, such as optical communication receivers, light barriers, encoders, and measurement equipment.</p>
       <p>The trade-off is that a photodiode often needs more careful circuit design than a basic LDR. Depending on the application, you may need to consider reverse bias, a transimpedance amplifier, ambient-light filtering, and the sensor's spectral response.</p>
